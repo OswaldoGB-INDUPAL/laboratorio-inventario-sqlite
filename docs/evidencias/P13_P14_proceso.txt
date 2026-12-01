@@ -1,0 +1,2 @@
+﻿pidof antes de reabrir: []
+pidof tras reabrir: [9349]
