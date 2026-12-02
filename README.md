@@ -6,7 +6,7 @@
 | **Asignatura** | Técnicas de Calidad de Software |
 | **Tecnología** | Flutter, Dart y SQLite (`sqflite`) |
 | **Plataforma** | Android (probado en emulador API 36) |
-| **Fecha** | 02/12/2026 |
+| **Fecha** | 01/12/2026 |
 
 ## Objetivo
 

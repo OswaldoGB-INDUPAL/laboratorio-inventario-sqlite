@@ -4,7 +4,7 @@
 |---|---|
 | Estudiante | Oswaldo Enrique Guevara Berríos — Carné: 2946452022 |
 | Asignatura | Técnicas de Calidad de Software |
-| Fecha de ejecución | 02/12/2026 |
+| Fecha de ejecución | 01/12/2026 |
 | Dispositivo | Emulador Android `Medium_Phone_API_36.1` (Android 16, x86_64) |
 | Build | `flutter build apk --release --target-platform android-x64` (Flutter 3.47.5 / Dart 3.13.4) |
 | Análisis estático | `flutter analyze` → *No issues found!* |
