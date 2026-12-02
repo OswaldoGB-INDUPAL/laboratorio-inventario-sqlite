@@ -1,4 +1,4 @@
-# Laboratorio: Aplicación móvil Inventario con Flutter y SQLite
+﻿# Laboratorio: Aplicación móvil Inventario con Flutter y SQLite
 
 | | |
 |---|---|
@@ -44,7 +44,7 @@ La app administra productos (entidad `Producto`) con operaciones CRUD. Los datos
 ## Instalación
 
 ```bash
-git clone https://github.com/<usuario>/laboratorio-inventario-sqlite.git
+git clone https://github.com/OswaldoGB-INDUPAL/laboratorio-inventario-sqlite.git
 cd laboratorio-inventario-sqlite
 flutter pub get
 ```
